@@ -1,0 +1,35 @@
+{
+  "servers": {
+    "playwright-test": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "playwright",
+        "run-test-mcp-server"
+      ]
+    },
+    "playwright": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "@playwright/mcp@latest"
+      ]
+    },
+    "inflectra-spira": {
+      "type": "stdio",
+      "command": "py",
+      "args": [
+        "-3.12",
+        "-m",
+        "mcp_server_spira"
+      ],
+      "env": {
+       // "INFLECTRA_SPIRA_BASE_URL": "https://demo-eu.spiraservice.net/james-strahan3/MyProfile.aspx",
+        "INFLECTRA_SPIRA_BASE_URL": "https://demo-us.spiraservice.net/test-for-success/24/Erquirement/Tree.aspx",
+        "INFLECTRA_SPIRA_USERNAME": "administrator",
+        "INFLECTRA_SPIRA_API_KEY": "{4515BDBF-3137-4D36-9606-B29D8E6F0AED}"
+      }
+    }
+  },
+  "inputs": []
+}
